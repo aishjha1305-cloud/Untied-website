@@ -350,15 +350,6 @@ ${bundles()}
         <div data-reveal><p class="ui pink" style="margin:0 0 16px">The guiding star</p><h2 class="display">Part orbit. Part bird. Part comet. Part possibility.</h2><p class="lede" style="margin-top:20px">Our symbol is a celestial body moving through space. Its ambiguity lets each person discover their own meaning.</p></div>
         <div class="box" data-reveal><canvas id="storyCanvas" style="width:100%;height:100%;position:absolute;inset:0"></canvas></div>
       </div>
-    </section>
-    <section class="section wrap" style="padding-top:0">
-      <div class="two">
-        <div class="box" data-reveal><img src="${A.comet}" alt="" style="opacity:.8"><span class="mask wordmark"></span></div>
-        <div data-reveal><p class="ui pink" style="margin:0 0 16px">The box</p><h2 class="display">Opened like a night sky.</h2>
-          <div class="specs ui" style="display:grid;gap:12px;margin-top:24px"><span>✦ Halftone comet on deep space black</span><span>✦ Nova blue inside, scattered with trail stars</span><span>✦ "Remain Untied" on every side</span><span>✦ Care card and a QR code to our styling guide</span></div>
-          <p style="margin-top:30px"><a class="btn" href="#shop">Enter the store ${arrow}</a></p>
-        </div>
-      </div>
     </section>`;
   }
 
