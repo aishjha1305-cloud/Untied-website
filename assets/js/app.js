@@ -17,18 +17,18 @@
   ];
   // shape = how the square is folded for that look (drives the morphing scarf in "Ways to wear")
   const WAYS = [
-    { name: 'Headband', type: 'style', shape: 'strip', rot: -6, how: 'Fold into a long strip, wrap from the nape and knot on top.' },
-    { name: 'Neck knot', type: 'style', shape: 'triangle', rot: 0, how: 'Fold into a triangle, roll the long edge and tie loose to one side.' },
-    { name: 'Ponytail tie', type: 'style', shape: 'roll', rot: 18, how: 'Roll thin, loop twice around the hair tie and let the tails fall.' },
-    { name: 'Bandana top', type: 'style', shape: 'diamond', rot: 0, how: 'Take the oversized square, fold to a triangle and tie at the back and neck.' },
-    { name: 'Wrist cuff', type: 'style', shape: 'roll', rot: -12, how: 'Roll into a thin band, wrap twice and tuck the ends under.' },
-    { name: 'Belt loop', type: 'style', shape: 'triangle', rot: 180, how: 'Fold once, thread through a loop and let it hang from the hip.' },
-    { name: 'Rider', type: 'utility', shape: 'triangle', rot: 0, how: 'Triangle over nose and mouth, knot behind the head. Dust and sun stay out.' },
-    { name: 'Sweatband', type: 'utility', shape: 'strip', rot: 4, how: 'A tight strip across the forehead for runs, gigs and festival days.' },
-    { name: 'Sun cover', type: 'utility', shape: 'square', rot: 0, how: 'Open it flat over your head or shoulders when the afternoon gets loud.' },
-    { name: 'Bag charm', type: 'carry', shape: 'roll', rot: 40, how: 'Double knot around the strap of any tote or backpack.' },
-    { name: 'Pocket square', type: 'carry', shape: 'pocket', rot: 0, how: 'Fold into a neat rectangle with one star corner peeking out.' },
-    { name: 'Gift wrap', type: 'carry', shape: 'square', rot: 45, how: 'Wrap a present the furoshiki way. The wrap becomes the second gift.' }
+    { name: 'Headband', type: 'style', shape: 'strip', rot: -6, how: 'Fold into a long strip, wrap from the nape and knot on top.', steps: ["Lay the bandana flat, print side down.", "Fold it corner to corner into a triangle.", "Fold from the long edge in 4 cm bands until you have a long strip.", "Place the middle at the nape of your neck, under your hair.", "Bring both ends up and tie a double knot on top, or just off centre."] },
+    { name: 'Neck knot', type: 'style', shape: 'triangle', rot: 0, how: 'Fold into a triangle, roll the long edge and tie loose to one side.', steps: ["Fold the bandana corner to corner into a triangle.", "Roll loosely from the long edge towards the point, stopping halfway.", "Drape it around your neck with the point at the front.", "Tie the two ends in a small knot at one side of the neck.", "Turn the knot slightly forward and fluff out the point."] },
+    { name: 'Ponytail tie', type: 'style', shape: 'roll', rot: 18, how: 'Roll thin, loop twice around the hair tie and let the tails fall.', steps: ["Tie your hair up with a plain elastic first.", "Fold the bandana into a triangle, then into a thin strip.", "Wrap the middle of the strip around the elastic twice.", "Tie a single knot or a loose bow on top.", "Pull the tails long and let them fall with the ponytail."] },
+    { name: 'Bandana top', type: 'style', shape: 'diamond', rot: 0, how: 'Take the oversized square, fold to a triangle and tie at the back and neck.', steps: ["Use the Oversized size for this one.", "Fold it corner to corner into a triangle, point facing down.", "Hold the long edge across your chest, print side out.", "Tie the two top corners behind your neck.", "Bring the side corners round and knot them at the middle of your back."] },
+    { name: 'Wrist cuff', type: 'style', shape: 'roll', rot: -12, how: 'Roll into a thin band, wrap twice and tuck the ends under.', steps: ["Fold the bandana into a triangle.", "Roll from the long edge to the point to make a thin rope.", "Lay the middle on the inside of your wrist.", "Wrap both ends around twice, keeping it flat.", "Tie a small knot and tuck the ends under the wraps."] },
+    { name: 'Belt loop', type: 'style', shape: 'triangle', rot: 180, how: 'Fold once, thread through a loop and let it hang from the hip.', steps: ["Fold the bandana into a triangle.", "Fold the long edge over by a few centimetres for a clean line.", "Thread one corner through a belt loop on your hip.", "Knot that corner around the loop once.", "Let the triangle hang loose so the print shows."] },
+    { name: 'Rider', type: 'utility', shape: 'triangle', rot: 0, how: 'Triangle over nose and mouth, knot behind the head. Dust and sun stay out.', steps: ["Fold the bandana corner to corner into a triangle.", "Hold the long edge across the bridge of your nose.", "Let the point hang down over your chin.", "Take the two ends behind your head.", "Tie a firm double knot at the back, under your hair."] },
+    { name: 'Sweatband', type: 'utility', shape: 'strip', rot: 4, how: 'A tight strip across the forehead for runs, gigs and festival days.', steps: ["Fold the bandana into a triangle.", "Fold from the long edge into a narrow strip, about 4 cm wide.", "Place the middle across your forehead, just above the brows.", "Tie it tight at the back of your head.", "Tuck the tails under so they stay put while you move."] },
+    { name: 'Sun cover', type: 'utility', shape: 'square', rot: 0, how: 'Open it flat over your head or shoulders when the afternoon gets loud.', steps: ["Open the bandana out flat.", "Lay it over the top of your head or across your shoulders.", "For the head, pull the front edge just over your forehead.", "Tie the back two corners under your hair at the nape.", "Leave the rest loose so air can move."] },
+    { name: 'Bag charm', type: 'carry', shape: 'roll', rot: 40, how: 'Double knot around the strap of any tote or backpack.', steps: ["Fold the bandana into a triangle, then roll it thin.", "Find the base of your bag strap, where it meets the bag.", "Wrap the middle of the roll around the strap.", "Tie a double knot on the outside of the strap.", "Pull the ends to equal length and let them swing."] },
+    { name: 'Pocket square', type: 'carry', shape: 'pocket', rot: 0, how: 'Fold into a neat rectangle with one star corner peeking out.', steps: ["Lay the bandana flat and fold it in half.", "Fold it in half again to make a small square.", "Fold the sides in so it is a little narrower than your pocket.", "Turn it so a printed star corner points up.", "Slide it into a chest pocket with that corner showing."] },
+    { name: 'Gift wrap', type: 'carry', shape: 'square', rot: 45, how: 'Wrap a present the furoshiki way. The wrap becomes the second gift.', steps: ["Lay the bandana flat in a diamond, print side down.", "Place the gift in the centre.", "Fold the bottom corner over the gift, then the top corner over that.", "Bring the left and right corners up over the top.", "Tie them in a double knot and fan out the tips."] }
   ];
   const SHAPES = {
     square: '0% 0%, 50% 0%, 100% 0%, 100% 50%, 100% 100%, 50% 100%, 0% 100%, 0% 50%',
@@ -282,9 +282,14 @@ ${bundles()}
         <div><p class="ui pink" style="margin:0">✦ Ways to wear · ${WAYS.length} ways</p><h1 class="display">One square. Twelve ways.</h1></div>
         <div class="cats" role="group" aria-label="Filter ways">${types.map(([id, l]) => `<button class="cat ${id === 'all' ? 'on' : ''}" data-way-type="${id}">${l}</button>`).join('')}</div>
         <ol class="wx-list">${WAYS.map((w, i) => `<li><button class="wx-row" data-wx="${i}" data-type="${w.type}"><span class="ui">${pad(i + 1)}</span>${esc(w.name)}</button></li>`).join('')}</ol>
-        <div class="wx-detail" aria-live="polite"><p class="ui pink" id="wxType"></p><h2 id="wxName"></h2><p id="wxHow"></p><a class="link ui dim" id="wxShown" href="#shop"></a></div>
+        <div class="wx-detail" aria-live="polite"><p class="ui pink" id="wxType"></p><h2 id="wxName"></h2><p id="wxHow"></p><p class="wx-links"><a class="link ui" href="#wxSteps" data-wx-jump>Step by step ↓</a><a class="link ui dim" id="wxShown" href="#shop"></a></p></div>
         <a class="btn" href="#shop">Shop the collection ${arrow}</a>
       </div>
+    </section>
+    <section class="wrap wx-steps" id="wxSteps">
+      <div class="wx-steps-head"><div><p class="ui pink" style="margin:0">✦ Step by step</p><h2 class="display" id="wxStepsTitle"></h2></div>
+        <button class="btn ghost" data-wx-step="1">Next way →</button></div>
+      <ol class="wx-step-list" id="wxStepList" aria-live="polite"></ol>
     </section>`;
   }
   function bindWaysPage() {
@@ -303,8 +308,11 @@ ${bundles()}
       }
       $('#wxN').textContent = `${pad(i + 1)} / ${pad(WAYS.length)}`;
       $('#wxType').textContent = w.type; $('#wxName').textContent = w.name; $('#wxHow').textContent = w.how;
+      $('#wxStepsTitle').textContent = `How to tie the ${w.name}`;
+      $('#wxStepList').innerHTML = w.steps.map((t, n) => `<li><span class="ui">${pad(n + 1)}</span><p>${esc(t)}</p></li>`).join('');
       const a = $('#wxShown'); a.textContent = `Shown in ${p.name}`; a.href = `#p-${p.product.id}`;
     };
+    $('[data-wx-jump]').addEventListener('click', e => { e.preventDefault(); $('#wxSteps').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); });
     const visible = () => $$('.wx-row').filter(r => !r.closest('li').hidden).map(r => +r.dataset.wx);
     $$('.wx-row').forEach(r => { r.addEventListener('click', () => show(+r.dataset.wx)); r.addEventListener('mouseenter', () => fine && show(+r.dataset.wx)); });
     $$('[data-wx-step]').forEach(b => b.addEventListener('click', () => { const v = visible(); show(v[(v.indexOf(cur) + +b.dataset.wxStep + v.length) % v.length]); }));

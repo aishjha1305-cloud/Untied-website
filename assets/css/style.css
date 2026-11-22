@@ -641,3 +641,26 @@ html.star-cursor input, html.star-cursor textarea { cursor: text !important; }
 .colour:hover { border-color: var(--moon-dim); }
 .colour.on { border-color: var(--saturn); box-shadow: inset 0 0 0 1px var(--saturn); background: var(--space-2); }
 .colour.on span { color: var(--moon); }
+
+/* Ways to wear: step-by-step for the selected way */
+.wx-links { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: baseline; }
+.wx-links a { font-size: 11px; }
+.wx-links [data-wx-jump] { color: var(--saturn); }
+.wx-steps { padding-block: 0 clamp(60px, 8vw, 110px); scroll-margin-top: 90px; }
+.wx-steps-head { display: flex; justify-content: space-between; align-items: end; gap: 20px; flex-wrap: wrap; padding-top: 28px; border-top: 1px solid var(--line); }
+.wx-steps-head h2 { font-size: clamp(24px, 2.6vw, 38px); margin: 10px 0 0; }
+.wx-step-list { list-style: none; margin: 28px 0 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; counter-reset: none; }
+.wx-step-list li { background: var(--space-2); border: 1px solid var(--line); border-radius: 4px; padding: 18px 18px 22px; display: grid; gap: 14px; align-content: start; animation: wxIn .5s var(--ease-out) both; }
+.wx-step-list li:nth-child(2) { animation-delay: 60ms; } .wx-step-list li:nth-child(3) { animation-delay: 120ms; }
+.wx-step-list li:nth-child(4) { animation-delay: 180ms; } .wx-step-list li:nth-child(5) { animation-delay: 240ms; }
+.wx-step-list .ui { font: 400 30px/1 var(--f-display); color: var(--saturn); letter-spacing: .02em; }
+.wx-step-list p { margin: 0; color: var(--moon); font-size: 15px; line-height: 1.45; }
+@keyframes wxIn { from { opacity: 0; transform: translateY(8px); } }
+@media (prefers-reduced-motion: reduce) { .wx-step-list li { animation: none; } }
+@media (max-width: 1100px) { .wx-step-list { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 640px) {
+  .wx-step-list { grid-template-columns: 1fr; gap: 0; border-top: 1px solid var(--line); margin-top: 18px; }
+  .wx-step-list li { grid-template-columns: 44px 1fr; background: none; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; padding: 14px 0; gap: 10px; }
+  .wx-step-list .ui { font-size: 22px; }
+  .wx-steps-head .btn { display: none; }
+}
