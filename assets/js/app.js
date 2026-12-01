@@ -185,7 +185,6 @@ ${bundles()}
       <span class="dots fade-down" style="opacity:.14"></span>
       <p class="ui pink">✦ Store · ${DATA.products.length} prints · ${prints().length} colourways</p>
       <h1 class="display">${c ? esc(c.name) : DATA.collections.length === 1 ? esc(DATA.collections[0].name) : 'All bandanas'}</h1>
-      <p class="lede">${c ? esc(c.blurb) : (DATA.collections.length === 1 ? esc(DATA.collections[0].blurb) : 'Every print, every fabric. Each one made for a different orbit.')}</p>
     </section>
     <section class="wrap" style="padding-bottom:110px">
       <div class="toolbar">${DATA.collections.length > 1 ? cats(filter) : `<span class="ui dim">${DATA.products.length} prints · ${prints().length} colourways · Satin</span>`}
